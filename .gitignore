@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.vite/
+*.log
+.DS_Store
+
+# Local previews and tool state (not part of the site)
+shots/
+.agents/
+.claude/
+.tools/
+skills-lock.json
